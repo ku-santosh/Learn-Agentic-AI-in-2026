@@ -1,0 +1,1 @@
+-- Indexes, EXPLAIN ANALYZE, EXISTS vs IN, optimization notes

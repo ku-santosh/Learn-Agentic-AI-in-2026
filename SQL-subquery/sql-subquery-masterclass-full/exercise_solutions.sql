@@ -1,0 +1,1 @@
+-- 25 practice exercises with solutions outline

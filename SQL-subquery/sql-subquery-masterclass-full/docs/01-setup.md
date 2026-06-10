@@ -1,0 +1,2 @@
+# Setup
+Docker + PostgreSQL setup
