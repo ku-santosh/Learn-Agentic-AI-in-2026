@@ -1,11 +1,15 @@
 from google import genai
 
 client = genai.Client(
-    api_key="AIzaSyBjA34ENgeGNplvIqCP-qcH2fuMkqxdO7o"
+    api_key="AQ.-SKG-Ab8RN6KMjxY_Ok4IMgb4qUHXhLdMcHTBiSnZFF-xyuqjdhduEg"
 )
 
-response = client.models.generate_content(
-    model="gemini-2.5-flash", contents="Explain how AI works in a few words"
-)
+interaction = client.interactions.create(
+    model="gemini-3.5-flash",
+    input="Explain how AI works in a few words"
 
-print(response.text)
+)
+for event in interaction:
+    print(event)
+    print("-----")
+print(interaction.output_text)
