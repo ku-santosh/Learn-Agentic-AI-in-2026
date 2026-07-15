@@ -1,7 +1,7 @@
 from google import genai
 
 client = genai.Client(
-    api_key="AQ.-SKG-Ab8RN6KMjxY_Ok4IMgb4qUHXhLdMcHTBiSnZFF-xyuqjdhduEg"
+    api_key=""
 )
 
 interaction = client.interactions.create(
